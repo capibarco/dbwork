@@ -68,7 +68,7 @@ INSERT INTO PARAMETERS (CODE, NAME, VALUE, UNIT, EQUIPMENT_TYPE_CODE) VALUES
 ('PAR-01', 'Мощность', '15', 'кВт', 'EQ-02'),
 ('PAR-02', 'Производительность', '120', 'м3/ч', 'EQ-01'),
 ('PAR-03', 'Давление', '8', 'бар', 'EQ-03'),
-('PAR-04', 'Напряжение', '380', 'В' 'EQ-02');
+('PAR-04', 'Напряжение', '380', 'В', 'EQ-02');
 
 INSERT INTO PACKS (CODE, NAME, CREATED_DATE, USER_CODE, PARAMETER_CODE) VALUES
 ('PACK-01', 'Партия 1', '2026-09-15', 'USER-01', 'PAR-01'),
